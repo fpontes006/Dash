@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Ambiente e segredos
+.env
+*.env
+
+# Navegador / automação (nunca versionar perfil ou sessões)
+perfil_navegador/
+chrome-profile/
+*.crdownload
+
+# Saídas geradas
+*.xlsx
+!challenge.xlsx
+outputs/
+logs/
+*.log
+
+# IDE / sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
